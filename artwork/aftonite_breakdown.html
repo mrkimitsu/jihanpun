@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Jihan Pun - Artwork</title>
+        <link rel="icon" type="image/png" href="../favicon.png">
+        <link rel="stylesheet" href="../css_styles/pages.css">
+
+        <!--Mobile compatibility-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1><ins>Breakdown</ins></h1>
+        <h2><ins>Aftonite</ins></h2>
+
+        <center>
+            <p style="font-size: 1.267vw;">
+                This render was made for a friend named Will. He wanted me to make showcase a fictional metal that appeared in
+                a story of his. The material was based on a metal from <span style="color: #cc76d1;">Star Wars</span>
+                known as <span style="color: #cc76d1;">Beskar</span>.
+            </p>
+        </center>
+
+        --<!--
+        <img
+            src="render3d/da_aftonite/aftonite_v1.webp" alt="aftonite_v1"
+            style="border: 2px solid #98e491; width: 640px; height: 360px;"
+        >
+        -->
+
+        <div class="gallery">
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/scr1.webp">
+                        <img src="render3d/da_aftonite/scr1.webp" alt="screenshot1">
+                    </a>
+                    <p>Metal ore mesh.</p>
+                </center>
+            </div>
+
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/scr2.webp">
+                        <img src="render3d/da_aftonite/scr2.webp" alt="screenshot2">
+                    </a>
+                    <p>The Rock.</p>
+                </center>
+            </div>
+
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/scr3.webp">
+                        <img src="render3d/da_aftonite/scr3.webp" alt="screenshot3">
+                    </a>
+                    <p>
+                        Similarly to how sprinkles are added on a donut in <span style="color: #c5947c;">Blender</span>,
+                        I gave the rock mesh a hair particle system.
+                    </p>
+                </center>
+            </div>
+
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/scr4.webp">
+                        <img src="render3d/da_aftonite/scr4.webp" alt="screenshot4">
+                    </a>
+                    <p>After that, I gave the objects a base colour material and added the camera.</p>
+                </center>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/scr5.webp">
+                        <img src="render3d/da_aftonite/scr5.webp" alt="screenshot5">
+                    </a>
+                    <p>
+                        Next, I went into the Shader Editor to make the wood material by following this
+                        <a target="_blank" href="https://www.youtube.com/watch?v=OZCGFrLIu4M"><ins>tutorial</ins></a>.
+                    </p>
+                </center>
+            </div>
+
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/scr6.webp">
+                        <img src="render3d/da_aftonite/scr6.webp" alt="screenshot6">
+                    </a>
+                    <p>
+                        Then, I added a light source and made the metal bars and the ore look a bit more premium with this
+                        <a target="_blank" href="https://www.youtube.com/watch?v=q-bWV52Scus"><ins>tutorial</ins></a>.
+                    </p>
+                </center>
+            </div>
+
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/scr7.webp">
+                        <img src="render3d/da_aftonite/scr7.webp" alt="screenshot7">
+                    </a>
+                    <p>
+                        Opposed to making a material for the rock with the Shader Editor, I used a simple image texture.
+                    </p>
+                </center>
+            </div>
+
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/aftonite_v1.webp">
+                        <img src="render3d/da_aftonite/aftonite_v1.webp" alt="render_v1">
+                    </a>
+                </center>
+                <ul>
+                    <li>Before I rendered the image, I gave the metal bars the same metallic material as the ore.</li>
+                    <li>
+                        After Will gave me the logo he wanted to use, I converted it into a SVG file on
+                        <span style="color: #c5947c;">Photopea</span> and imported it into <span style="color: #c5947c;">Blender</span>.
+                    </li>
+                    <li>
+                        I applied a Boolean modifier to <i>engrave</i> the logo on the metal bars, which have beveled edges, and
+                        selected 'Shade Auto Smooth'.
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank", href="render3d/da_aftonite/scr8.webp">
+                        <img src="render3d/da_aftonite/scr8.webp" alt="screenshot8">
+                    </a>
+                </center>
+
+                <ul>
+                    <li>
+                        Since metal ores usually leave some <i>crumbs</i> on the floor like cookies, I tried to emulate that by
+                        first creating two vertex groups for the rocks and the metal and setting their particle systems' density
+                        to said vertex groups. This was left out since Will said that I "don't need them" and I didn't like how they
+                        turned out anyway.
+                    </li>
+                    <li>The metal bars' normal bump have a wave texture that is connected to its noise texture.</li>
+                    <li>The logo was darkened by baking a texture for the metal bars and using a color ramp.</li>
+                </ul>
+            </div>
+
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/aftonite_v2.webp">
+                        <img src="render3d/da_aftonite/aftonite_v2.webp" alt="render_v2">
+                    </a>
+                    <p>On the second version of the render, I applied the same wavy metal texture on the ore.</p>
+                </center>
+            </div>
+
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/aftonite_v3.webp">
+                        <img src="render3d/da_aftonite/aftonite_v3.webp" alt="render_v3">
+                    </a>
+                    <p>In the third render, I adjusted the contrast settings and the color of the lights to make the image more vibrant.</p>
+                </center>
+            </div>
+
+            <div class="gallery-item">
+                <center>
+                    <a target="_blank" href="render3d/da_aftonite/aftonite_v4.webp">
+                        <img src="render3d/da_aftonite/aftonite_v4.webp" alt="render_v4">
+                    </a>
+                    <p>For the final render, I removed the wavy metal texture on the ore because metal only looks like that once it's been molded.</p>
+                </center>
+            </div>
+        </div>
+        
+    </body>
+</html>
